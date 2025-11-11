@@ -28,7 +28,7 @@ A Chrome browser extension that helps you discover archived URLs from the Intern
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/BL404/waback.git
+   git clone https://github.com/bl4048881111/wabackurl.git
    ```
 
 2. Open Chrome and navigate to `chrome://extensions/`
